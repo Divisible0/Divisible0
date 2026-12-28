@@ -10,6 +10,7 @@ Away from the computer I'm usually climbing, listening to music or just doing ra
 
 ### My projects
 ---
+- `aero_sim`: aerodynamic simulation engine in OpenGL based on my render engine ([repo](https://github.com/Divisible0/aero_sim))
 - `3d_render_engine`: lightweight render engine in OpenGL; this should later be used for physics simulations ([repo](https://github.com/Divisible0/3d_render_engine))
 - `esp32_neo`: Swiss army knife for pentesting ([repo](https://github.com/Divisible0/esp32_neo))
 - `network_packets`: a tool for sending and receiving raw network packets
